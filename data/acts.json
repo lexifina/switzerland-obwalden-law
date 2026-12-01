@@ -7937,6 +7937,27 @@
    "images_source": null,
    "images_complete": false,
    "complete": false
+  },
+  {
+   "slug": "710-117",
+   "path": "710-117",
+   "id": "OGS 2026, 027",
+   "eli": null,
+   "title": "Ausführungsbestimmungen über die Mehrwertabgabe und die Abbruchprämie",
+   "short": "GDB 710.117",
+   "law_kind": "act",
+   "enacted": "2026-11-17",
+   "published": "2026-11-26",
+   "in_force": "2026-12-01",
+   "repealed": null,
+   "repealed_by": null,
+   "status": "in force",
+   "url": "http://gdb.ow.ch/app/de/texts_of_law/710.117",
+   "images": 0,
+   "images_omitted": 0,
+   "images_source": null,
+   "images_complete": false,
+   "complete": false
   }
  ]
 }
