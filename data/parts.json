@@ -417,6 +417,12 @@
     "975-611-ab-submg"
    ],
    "sha256": "c81fc285dbcf81373a302f46ed5673a3a7201b0469e7682ccf0f54ba4d7322b1"
+  },
+  "95-watch-20261201-000-new.json": {
+   "acts": [
+    "710-117"
+   ],
+   "sha256": "4fc7e01ef5c0acb4f71181c17767679cc32e84e239f13695c8a558ee231cad93"
   }
  },
  "schema": 1

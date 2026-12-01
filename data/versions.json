@@ -11277,6 +11277,23 @@
      "sha256": "abb013afda23ee72ae24e0b7510494ec056d8d31f0ead579a168425ee9229cdb"
     }
    ]
+  },
+  {
+   "slug": "710-117",
+   "short": "GDB 710.117",
+   "title": "Ausführungsbestimmungen über die Mehrwertabgabe und die Abbruchprämie",
+   "url": "http://gdb.ow.ch/app/de/texts_of_law/710.117",
+   "versions": [
+    {
+     "from": "2026-12-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 20,
+     "source_url": "https://gdb.ow.ch/api/de/texts_of_law/710.117",
+     "sha256": "9b70b4414e25a97ce44077907b7292b70cebc96cbe9622979cd34988294c6582"
+    }
+   ]
   }
  ]
 }
