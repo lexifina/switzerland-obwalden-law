@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Obwalden: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-11-30 06:34 UTC, Obwalden: Systematische Sammlung (gdb.ow.ch): 83 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 107 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-01 06:38 UTC, Obwalden: Systematische Sammlung (gdb.ow.ch): 70 Adressen gelesen; 1 hinzugefügt, 0 geändert, 0 entfernt; Änderungen gefunden; 109 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Obwalden: Systematische Sammlung (gdb.ow.ch)](https://gdb.ow.ch/) | `<act>/` | täglich | 2026-11-30 06:34 UTC | keine Änderung | beobachtet |
+| [Obwalden: Systematische Sammlung (gdb.ow.ch)](https://gdb.ow.ch/) | `<act>/` | täglich | 2026-12-01 06:38 UTC | Änderungen gefunden | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-01 06:36](checks/2026-12.md#ch-lexwork-obwalden-20261201t063644z) | lexwork-obwalden | 70 | 1 | 0 | 0 | 109 (0) | Änderungen gefunden | [2](https://github.com/lexifina/switzerland-obwalden-law/compare/da7d16cb474c...154339963c04) |
 | [2026-11-30 06:32](checks/2026-11.md#ch-lexwork-obwalden-20261130t063249z) | lexwork-obwalden | 83 | 0 | 0 | 0 | 107 (0) | keine Änderung | — |
 | [2026-11-29 06:21](checks/2026-11.md#ch-lexwork-obwalden-20261129t062129z) | lexwork-obwalden | 85 | 0 | 0 | 0 | 107 (0) | keine Änderung | — |
 | [2026-11-28 06:28](checks/2026-11.md#ch-lexwork-obwalden-20261128t062812z) | lexwork-obwalden | 97 | 0 | 0 | 0 | 110 (0) | keine Änderung | — |

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T07:05:30Z",
+ "generated": "2026-12-01T07:03:14Z",
  "latest": {
   "lexwork-obwalden|switzerland/obwalden/acts": {
    "attempt": 1,
@@ -13,48 +13,66 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 54,
+    "checked": 55,
     "current": 378,
     "gone": 0,
     "held": 378,
     "not_at_source": 107,
     "out_of_scope": 31,
-    "pending": 0,
+    "pending": 1,
     "repo": 378,
-    "source_in_scope": 378
+    "source_in_scope": 379
    },
-   "check_id": "ch-lexwork-obwalden-20261130T063249Z",
-   "commits": null,
+   "check_id": "ch-lexwork-obwalden-20261201T063644Z",
+   "commits": {
+    "count": 2,
+    "from": "da7d16cb474c2f504882eb69328d1d3bd79bbf39",
+    "to": "154339963c04a6a3d04202cdcb51d3eee28c5873"
+   },
    "corpus": "switzerland/obwalden/acts",
    "error": null,
-   "finished": "2026-11-30T06:34:20Z",
+   "finished": "2026-12-01T06:38:30Z",
    "flags": [],
-   "gap": 107,
-   "note": "gdb.ow.ch: index of 516 acts (516 in force); held 378; 0 in force and in scope not held yet, 31 out of scope (land-use plans, concessions, directives, forms: as the builder), 107 published only as PDF; 54 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "no-change",
+   "gap": 109,
+   "note": "gdb.ow.ch: index of 517 acts (517 in force); held 378; 1 in force and in scope not held yet, 31 out of scope (land-use plans, concessions, directives, forms: as the builder), 107 published only as PDF; 54 held acts compared with the collection this check (every one within 7 days); 1 candidate acts read",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "710.117"
+    ],
     "changed": [],
     "removed": []
    },
-   "requests": 83,
+   "requests": 70,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "710.117"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "516 entries, 516 in force (gdb.ow.ch)",
+   "snapshot": "517 entries, 517 in force (gdb.ow.ch)",
    "source": "lexwork-obwalden",
-   "started": "2026-11-30T06:32:49Z",
+   "started": "2026-12-01T06:36:44Z",
    "unexplained": 0,
    "update": {
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [],
+     "new_acts": [
+      "710-117"
+     ]
+    },
     "left_for_next_check": 0,
     "letters_check_dropped": {},
-    "new": 0,
+    "new": 1,
     "nothing_new": 0,
-    "parts": [],
+    "parts": [
+     "95-watch-20261201-000-new.json"
+    ],
     "pdf_only": 0,
     "re_read": 0,
     "unreadable": 0
@@ -62,13 +80,13 @@
    "verify": {
     "cycle_days": 7,
     "examples": [],
-    "held": 378,
-    "method": "each act compared this check (54 of 378: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from gdb.ow.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "held": 379,
+    "method": "each act compared this check (55 of 379: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from gdb.ow.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {},
     "not_compared_why": null,
     "ok": true,
-    "swept": 54,
-    "versions_checked": 117,
+    "swept": 55,
+    "versions_checked": 103,
     "versions_differ": 0
    }
   }
