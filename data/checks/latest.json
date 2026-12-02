@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T07:03:14Z",
+ "generated": "2026-12-02T06:36:32Z",
  "latest": {
   "lexwork-obwalden|switzerland/obwalden/acts": {
    "attempt": 1,
@@ -14,65 +14,47 @@
    },
    "census": {
     "checked": 55,
-    "current": 378,
+    "current": 379,
     "gone": 0,
-    "held": 378,
+    "held": 379,
     "not_at_source": 107,
     "out_of_scope": 31,
-    "pending": 1,
-    "repo": 378,
+    "pending": 0,
+    "repo": 379,
     "source_in_scope": 379
    },
-   "check_id": "ch-lexwork-obwalden-20261201T063644Z",
-   "commits": {
-    "count": 2,
-    "from": "da7d16cb474c2f504882eb69328d1d3bd79bbf39",
-    "to": "154339963c04a6a3d04202cdcb51d3eee28c5873"
-   },
+   "check_id": "ch-lexwork-obwalden-20261202T061142Z",
+   "commits": null,
    "corpus": "switzerland/obwalden/acts",
    "error": null,
-   "finished": "2026-12-01T06:38:30Z",
+   "finished": "2026-12-02T06:12:59Z",
    "flags": [],
-   "gap": 109,
-   "note": "gdb.ow.ch: index of 517 acts (517 in force); held 378; 1 in force and in scope not held yet, 31 out of scope (land-use plans, concessions, directives, forms: as the builder), 107 published only as PDF; 54 held acts compared with the collection this check (every one within 7 days); 1 candidate acts read",
-   "outcome": "changed",
+   "gap": 107,
+   "note": "gdb.ow.ch: index of 517 acts (517 in force); held 379; 0 in force and in scope not held yet, 31 out of scope (land-use plans, concessions, directives, forms: as the builder), 107 published only as PDF; 55 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "710.117"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 70,
+   "requests": 63,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "710.117"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "517 entries, 517 in force (gdb.ow.ch)",
    "source": "lexwork-obwalden",
-   "started": "2026-12-01T06:36:44Z",
+   "started": "2026-12-02T06:11:42Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [],
-     "new_acts": [
-      "710-117"
-     ]
-    },
     "left_for_next_check": 0,
     "letters_check_dropped": {},
-    "new": 1,
+    "new": 0,
     "nothing_new": 0,
-    "parts": [
-     "95-watch-20261201-000-new.json"
-    ],
+    "parts": [],
     "pdf_only": 0,
     "re_read": 0,
     "unreadable": 0
@@ -86,7 +68,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 55,
-    "versions_checked": 103,
+    "versions_checked": 144,
     "versions_differ": 0
    }
   }

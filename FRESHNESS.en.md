@@ -8,9 +8,9 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Obwalden: systematic collection (gdb.ow.ch) · `switzerland/obwalden/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-01 06:38 UTC**.
-- Acts held here: 378; current at the source: 378; changed at the source since the version held here: 1; no longer at the source: 0.
-- Compared with the source in this read: 55 of the 378 acts held here; the others were not compared in this read (see the check's note).
-- Not published: 109 (held here, no longer at the source: 107, in force later: 2); with no reason: 0.
+- The official source last read and every act held here checked against it: **2026-12-02 06:12 UTC**.
+- Acts held here: 379; current at the source: 379; changed at the source since the version held here: 0; no longer at the source: 0.
+- Compared with the source in this read: 55 of the 379 acts held here; the others were not compared in this read (see the check's note).
+- Not published: 107 (held here, no longer at the source: 107); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
