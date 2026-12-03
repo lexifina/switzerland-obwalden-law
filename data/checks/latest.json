@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:36:32Z",
+ "generated": "2026-12-03T06:26:25Z",
  "latest": {
   "lexwork-obwalden|switzerland/obwalden/acts": {
    "attempt": 1,
@@ -14,49 +14,67 @@
    },
    "census": {
     "checked": 55,
-    "current": 379,
+    "current": 378,
     "gone": 0,
     "held": 379,
     "not_at_source": 107,
     "out_of_scope": 31,
-    "pending": 0,
+    "pending": 1,
     "repo": 379,
     "source_in_scope": 379
    },
-   "check_id": "ch-lexwork-obwalden-20261202T061142Z",
-   "commits": null,
+   "check_id": "ch-lexwork-obwalden-20261203T060158Z",
+   "commits": {
+    "count": 2,
+    "from": "1d9eef7897907f95150d4e3e3789bea3e247073a",
+    "to": "6659d102756adaee0360c63cc99b969ccabfaf4d"
+   },
    "corpus": "switzerland/obwalden/acts",
    "error": null,
-   "finished": "2026-12-02T06:12:59Z",
+   "finished": "2026-12-03T06:03:33Z",
    "flags": [],
-   "gap": 107,
+   "gap": 109,
    "note": "gdb.ow.ch: index of 517 acts (517 in force); held 379; 0 in force and in scope not held yet, 31 out of scope (land-use plans, concessions, directives, forms: as the builder), 107 published only as PDF; 55 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "no-change",
+   "outcome": "changed",
    "published": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "230.511"
+    ],
     "removed": []
    },
-   "requests": 63,
+   "requests": 64,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "230.511"
+    ],
     "removed": []
    },
    "snapshot": "517 entries, 517 in force (gdb.ow.ch)",
    "source": "lexwork-obwalden",
-   "started": "2026-12-02T06:11:42Z",
+   "started": "2026-12-03T06:01:58Z",
    "unexplained": 0,
    "update": {
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "230-511"
+     ],
+     "new_acts": []
+    },
     "left_for_next_check": 0,
     "letters_check_dropped": {},
     "new": 0,
     "nothing_new": 0,
-    "parts": [],
+    "parts": [
+     "95-watch-20261203-001.json"
+    ],
     "pdf_only": 0,
-    "re_read": 0,
+    "re_read": 1,
     "unreadable": 0
    },
    "verify": {
@@ -68,7 +86,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 55,
-    "versions_checked": 144,
+    "versions_checked": 154,
     "versions_differ": 0
    }
   }

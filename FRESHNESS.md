@@ -8,9 +8,9 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### Obwalden: Systematische Sammlung (gdb.ow.ch) · `switzerland/obwalden/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-02 06:12 UTC**.
-- Vorschriften hier: 379; aktuell gegenüber der Quelle: 379; an der Quelle geändert seit der Fassung hier: 0; nicht mehr an der Quelle: 0.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-03 06:03 UTC**.
+- Vorschriften hier: 379; aktuell gegenüber der Quelle: 378; an der Quelle geändert seit der Fassung hier: 1; nicht mehr an der Quelle: 0.
 - In diesem Lesen mit der Quelle verglichen: 55 der 379 Vorschriften hier; die übrigen wurden in diesem Lesen nicht verglichen (siehe die Anmerkung der Prüfung).
-- Nicht veröffentlicht: 107 (hier vorhanden, an der Quelle nicht mehr: 107); ohne Grund: 0.
+- Nicht veröffentlicht: 109 (hier vorhanden, an der Quelle nicht mehr: 107, tritt später in Kraft: 2); ohne Grund: 0.
 
 Im Einzelnen: [monitoring/](monitoring/README.md). Für Programme: [data/checks/latest.json](data/checks/latest.json).
