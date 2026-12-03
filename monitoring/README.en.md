@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Obwalden only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-02 06:12 UTC, Obwalden: systematic collection (gdb.ow.ch): 63 addresses read; 0 added, 0 changed, 0 removed; no change; 107 not published, 0 of them with no reason.
+**Last check:** 2026-12-03 06:03 UTC, Obwalden: systematic collection (gdb.ow.ch): 64 addresses read; 0 added, 1 changed, 0 removed; changes found; 109 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Obwalden: systematic collection (gdb.ow.ch)](https://gdb.ow.ch/) | `<act>/` | daily | 2026-12-02 06:12 UTC | no change | watched |
+| [Obwalden: systematic collection (gdb.ow.ch)](https://gdb.ow.ch/) | `<act>/` | daily | 2026-12-03 06:03 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-03 06:01](checks/2026-12.md#ch-lexwork-obwalden-20261203t060158z) | lexwork-obwalden | 64 | 0 | 1 | 0 | 109 (0) | changes found | [2](https://github.com/lexifina/switzerland-obwalden-law/compare/1d9eef789790...6659d102756a) |
 | [2026-12-02 06:11](checks/2026-12.md#ch-lexwork-obwalden-20261202t061142z) | lexwork-obwalden | 63 | 0 | 0 | 0 | 107 (0) | no change | — |
 | [2026-12-01 06:36](checks/2026-12.md#ch-lexwork-obwalden-20261201t063644z) | lexwork-obwalden | 70 | 1 | 0 | 0 | 109 (0) | changes found | [2](https://github.com/lexifina/switzerland-obwalden-law/compare/da7d16cb474c...154339963c04) |
 | [2026-11-30 06:32](checks/2026-11.md#ch-lexwork-obwalden-20261130t063249z) | lexwork-obwalden | 83 | 0 | 0 | 0 | 107 (0) | no change | — |
