@@ -6180,12 +6180,21 @@
    "versions": [
     {
      "from": "2020-03-01",
+     "to": "2026-11-30",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 11,
+     "source_url": "https://gdb.ow.ch/api/de/texts_of_law/230.511/versions/1413",
+     "sha256": "72f24f7ffb833c7904e647a1f4ef6c1e893e3c54fe446b7d6be5f259027ee109"
+    },
+    {
+     "from": "2026-12-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 11,
      "source_url": "https://gdb.ow.ch/api/de/texts_of_law/230.511",
-     "sha256": "a75639944984fab8c0fda88c4340a8cb5e94e0d1aaf98492d9ad3d185b7b533e"
+     "sha256": "1d61be3b38be1d16b97b56805b1eb6bfdd8c698d07ab7014ee5e2fee5916cb5a"
     }
    ]
   },
