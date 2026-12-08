@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Obwalden only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-07 06:05 UTC, Obwalden: systematic collection (gdb.ow.ch): 63 addresses read; 0 added, 0 changed, 0 removed; no change; 107 not published, 0 of them with no reason.
+**Last check:** 2026-12-08 06:07 UTC, Obwalden: systematic collection (gdb.ow.ch): 63 addresses read; 0 added, 0 changed, 0 removed; no change; 109 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Obwalden: systematic collection (gdb.ow.ch)](https://gdb.ow.ch/) | `<act>/` | daily | 2026-12-07 06:05 UTC | no change | watched |
+| [Obwalden: systematic collection (gdb.ow.ch)](https://gdb.ow.ch/) | `<act>/` | daily | 2026-12-08 06:07 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-08 06:06](checks/2026-12.md#ch-lexwork-obwalden-20261208t060620z) | lexwork-obwalden | 63 | 0 | 0 | 0 | 109 (0) | no change | — |
 | [2026-12-07 06:04](checks/2026-12.md#ch-lexwork-obwalden-20261207t060425z) | lexwork-obwalden | 63 | 0 | 0 | 0 | 107 (0) | no change | — |
 | [2026-12-06 06:10](checks/2026-12.md#ch-lexwork-obwalden-20261206t061014z) | lexwork-obwalden | 63 | 0 | 0 | 0 | 107 (0) | no change | — |
 | [2026-12-05 06:00](checks/2026-12.md#ch-lexwork-obwalden-20261205t060023z) | lexwork-obwalden | 64 | 0 | 0 | 0 | 111 (0) | no change | — |

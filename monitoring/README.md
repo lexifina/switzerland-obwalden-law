@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Obwalden: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-07 06:05 UTC, Obwalden: Systematische Sammlung (gdb.ow.ch): 63 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 107 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-08 06:07 UTC, Obwalden: Systematische Sammlung (gdb.ow.ch): 63 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 109 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Obwalden: Systematische Sammlung (gdb.ow.ch)](https://gdb.ow.ch/) | `<act>/` | täglich | 2026-12-07 06:05 UTC | keine Änderung | beobachtet |
+| [Obwalden: Systematische Sammlung (gdb.ow.ch)](https://gdb.ow.ch/) | `<act>/` | täglich | 2026-12-08 06:07 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-08 06:06](checks/2026-12.md#ch-lexwork-obwalden-20261208t060620z) | lexwork-obwalden | 63 | 0 | 0 | 0 | 109 (0) | keine Änderung | — |
 | [2026-12-07 06:04](checks/2026-12.md#ch-lexwork-obwalden-20261207t060425z) | lexwork-obwalden | 63 | 0 | 0 | 0 | 107 (0) | keine Änderung | — |
 | [2026-12-06 06:10](checks/2026-12.md#ch-lexwork-obwalden-20261206t061014z) | lexwork-obwalden | 63 | 0 | 0 | 0 | 107 (0) | keine Änderung | — |
 | [2026-12-05 06:00](checks/2026-12.md#ch-lexwork-obwalden-20261205t060023z) | lexwork-obwalden | 64 | 0 | 0 | 0 | 111 (0) | keine Änderung | — |
