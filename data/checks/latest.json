@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T06:29:20Z",
+ "generated": "2026-12-08T06:33:18Z",
  "latest": {
   "lexwork-obwalden|switzerland/obwalden/acts": {
    "attempt": 1,
@@ -23,13 +23,13 @@
     "repo": 379,
     "source_in_scope": 379
    },
-   "check_id": "ch-lexwork-obwalden-20261207T060425Z",
+   "check_id": "ch-lexwork-obwalden-20261208T060620Z",
    "commits": null,
    "corpus": "switzerland/obwalden/acts",
    "error": null,
-   "finished": "2026-12-07T06:05:41Z",
+   "finished": "2026-12-08T06:07:37Z",
    "flags": [],
-   "gap": 107,
+   "gap": 109,
    "note": "gdb.ow.ch: index of 517 acts (517 in force); held 379; 0 in force and in scope not held yet, 31 out of scope (land-use plans, concessions, directives, forms: as the builder), 107 published only as PDF; 55 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -47,7 +47,7 @@
    },
    "snapshot": "517 entries, 517 in force (gdb.ow.ch)",
    "source": "lexwork-obwalden",
-   "started": "2026-12-07T06:04:25Z",
+   "started": "2026-12-08T06:06:20Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -68,7 +68,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 55,
-    "versions_checked": 115,
+    "versions_checked": 122,
     "versions_differ": 0
    }
   }
