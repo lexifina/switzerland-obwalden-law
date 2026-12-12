@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T15:09:28Z",
+ "generated": "2026-12-12T15:09:22Z",
  "latest": {
   "lexwork-obwalden|switzerland/obwalden/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-obwalden-20261211T150642Z",
+   "check_id": "ch-lexwork-obwalden-20261212T150639Z",
    "commits": null,
    "corpus": "switzerland/obwalden/acts",
    "error": "RuntimeError: switzerland-obwalden-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-11T15:06:45Z",
+   "finished": "2026-12-12T15:06:41Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-obwalden",
-   "started": "2026-12-11T15:06:42Z",
+   "started": "2026-12-12T15:06:39Z",
    "unexplained": 0,
    "verify": null
   }
