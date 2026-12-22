@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Obwalden only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-21 15:06 UTC, Obwalden: systematic collection (gdb.ow.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-22 15:07 UTC, Obwalden: systematic collection (gdb.ow.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-22 15:07](checks/2026-12.md#ch-lexwork-obwalden-20261222t150719z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 14:09](checks/2026-12.md#ch-lexwork-obwalden-20261222t140958z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 13:09](checks/2026-12.md#ch-lexwork-obwalden-20261222t130936z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 12:09](checks/2026-12.md#ch-lexwork-obwalden-20261222t120935z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 11:10](checks/2026-12.md#ch-lexwork-obwalden-20261222t111006z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 10:09](checks/2026-12.md#ch-lexwork-obwalden-20261222t100950z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 09:09](checks/2026-12.md#ch-lexwork-obwalden-20261222t090952z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 08:09](checks/2026-12.md#ch-lexwork-obwalden-20261222t080937z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 05:19](checks/2026-12.md#ch-lexwork-obwalden-20261222t051946z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-21 15:06](checks/2026-12.md#ch-lexwork-obwalden-20261221t150647z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-21 14:06](checks/2026-12.md#ch-lexwork-obwalden-20261221t140655z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-21 13:06](checks/2026-12.md#ch-lexwork-obwalden-20261221t130647z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
