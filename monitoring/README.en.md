@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Obwalden only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:07 UTC, Obwalden: systematic collection (gdb.ow.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:25 UTC, Obwalden: systematic collection (gdb.ow.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:25](checks/2026-12.md#ch-lexwork-obwalden-20261226t212500z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-obwalden-20261223t080941z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-obwalden-20261223t052017z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:07](checks/2026-12.md#ch-lexwork-obwalden-20261222t150719z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:09](checks/2026-12.md#ch-lexwork-obwalden-20261222t140958z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:09](checks/2026-12.md#ch-lexwork-obwalden-20261222t130936z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -122,9 +125,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 06:21](checks/2026-11.md#ch-lexwork-obwalden-20261129t062129z) | lexwork-obwalden | 85 | 0 | 0 | 0 | 107 (0) | no change | — |
 | [2026-11-28 06:28](checks/2026-11.md#ch-lexwork-obwalden-20261128t062812z) | lexwork-obwalden | 97 | 0 | 0 | 0 | 110 (0) | no change | — |
 | [2026-11-27 06:36](checks/2026-11.md#ch-lexwork-obwalden-20261127t063641z) | lexwork-obwalden | 135 | 0 | 0 | 0 | 108 (0) | no change | — |
-| [2026-11-26 06:35](checks/2026-11.md#ch-lexwork-obwalden-20261126t063505z) | lexwork-obwalden | 160 | 0 | 0 | 0 | 110 (0) | no change | — |
-| [2026-11-25 07:23](checks/2026-11.md#ch-lexwork-obwalden-20261125t072346z) | lexwork-obwalden | 262 | 80 | 0 | 0 | 107 (0) | changes found | [107](https://github.com/lexifina/switzerland-obwalden-law/compare/2c22f4e77188...6d90aa17b21a) |
-| [2026-11-24 12:13](checks/2026-11.md#ch-lexwork-obwalden-20261124t121334z) | lexwork-obwalden | 275 | 230 | 0 | 0 | 163 (0) | changes found | [160](https://github.com/lexifina/switzerland-obwalden-law/compare/45788458216b...e24b87ba08b5) |
 
 ## Check it yourself
 

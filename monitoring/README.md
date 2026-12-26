@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Obwalden: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-22 15:07 UTC, Obwalden: Systematische Sammlung (gdb.ow.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-26 21:25 UTC, Obwalden: Systematische Sammlung (gdb.ow.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,9 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:25](checks/2026-12.md#ch-lexwork-obwalden-20261226t212500z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-obwalden-20261223t080941z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-obwalden-20261223t052017z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 15:07](checks/2026-12.md#ch-lexwork-obwalden-20261222t150719z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 14:09](checks/2026-12.md#ch-lexwork-obwalden-20261222t140958z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 13:09](checks/2026-12.md#ch-lexwork-obwalden-20261222t130936z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -122,9 +125,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-11-29 06:21](checks/2026-11.md#ch-lexwork-obwalden-20261129t062129z) | lexwork-obwalden | 85 | 0 | 0 | 0 | 107 (0) | keine Änderung | — |
 | [2026-11-28 06:28](checks/2026-11.md#ch-lexwork-obwalden-20261128t062812z) | lexwork-obwalden | 97 | 0 | 0 | 0 | 110 (0) | keine Änderung | — |
 | [2026-11-27 06:36](checks/2026-11.md#ch-lexwork-obwalden-20261127t063641z) | lexwork-obwalden | 135 | 0 | 0 | 0 | 108 (0) | keine Änderung | — |
-| [2026-11-26 06:35](checks/2026-11.md#ch-lexwork-obwalden-20261126t063505z) | lexwork-obwalden | 160 | 0 | 0 | 0 | 110 (0) | keine Änderung | — |
-| [2026-11-25 07:23](checks/2026-11.md#ch-lexwork-obwalden-20261125t072346z) | lexwork-obwalden | 262 | 80 | 0 | 0 | 107 (0) | Änderungen gefunden | [107](https://github.com/lexifina/switzerland-obwalden-law/compare/2c22f4e77188...6d90aa17b21a) |
-| [2026-11-24 12:13](checks/2026-11.md#ch-lexwork-obwalden-20261124t121334z) | lexwork-obwalden | 275 | 230 | 0 | 0 | 163 (0) | Änderungen gefunden | [160](https://github.com/lexifina/switzerland-obwalden-law/compare/45788458216b...e24b87ba08b5) |
 
 ## Selbst prüfen
 
