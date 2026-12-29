@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Obwalden: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-26 21:25 UTC, Obwalden: Systematische Sammlung (gdb.ow.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-29 15:07 UTC, Obwalden: Systematische Sammlung (gdb.ow.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,14 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:06](checks/2026-12.md#ch-lexwork-obwalden-20261229t150658z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-obwalden-20261229t140710z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-obwalden-20261229t130709z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 12:08](checks/2026-12.md#ch-lexwork-obwalden-20261229t120812z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 11:07](checks/2026-12.md#ch-lexwork-obwalden-20261229t110710z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 10:07](checks/2026-12.md#ch-lexwork-obwalden-20261229t100705z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 08:08](checks/2026-12.md#ch-lexwork-obwalden-20261229t080838z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 05:20](checks/2026-12.md#ch-lexwork-obwalden-20261229t052045z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-26 21:25](checks/2026-12.md#ch-lexwork-obwalden-20261226t212500z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-obwalden-20261223t080941z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-obwalden-20261223t052017z) | lexwork-obwalden | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -122,9 +130,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-12-02 06:11](checks/2026-12.md#ch-lexwork-obwalden-20261202t061142z) | lexwork-obwalden | 63 | 0 | 0 | 0 | 107 (0) | keine Änderung | — |
 | [2026-12-01 06:36](checks/2026-12.md#ch-lexwork-obwalden-20261201t063644z) | lexwork-obwalden | 70 | 1 | 0 | 0 | 109 (0) | Änderungen gefunden | [2](https://github.com/lexifina/switzerland-obwalden-law/compare/da7d16cb474c...154339963c04) |
 | [2026-11-30 06:32](checks/2026-11.md#ch-lexwork-obwalden-20261130t063249z) | lexwork-obwalden | 83 | 0 | 0 | 0 | 107 (0) | keine Änderung | — |
-| [2026-11-29 06:21](checks/2026-11.md#ch-lexwork-obwalden-20261129t062129z) | lexwork-obwalden | 85 | 0 | 0 | 0 | 107 (0) | keine Änderung | — |
-| [2026-11-28 06:28](checks/2026-11.md#ch-lexwork-obwalden-20261128t062812z) | lexwork-obwalden | 97 | 0 | 0 | 0 | 110 (0) | keine Änderung | — |
-| [2026-11-27 06:36](checks/2026-11.md#ch-lexwork-obwalden-20261127t063641z) | lexwork-obwalden | 135 | 0 | 0 | 0 | 108 (0) | keine Änderung | — |
 
 ## Selbst prüfen
 
