@@ -1,5 +1,4 @@
-## 1. Wahl des Verwaltungsrats
-## 2. Aufsicht über das Elektrizitätswerk Obwalden
+## 1. Verwaltungsrat
+## 2. Aufsicht
 ## 3. Geschäftsbericht, Jahresrechnung, Revision
 ## 4. Verzinsung des Dotationskapitals
-## 5. Schlussbestimmungen
