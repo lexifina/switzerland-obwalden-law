@@ -1,6 +1,6 @@
 # Ausführungsbestimmungen über die Spesenentschädigungen und Zulagen im Staatsdienst
 
-GDB 141.114 · 3 versions, from 2012-01-01 (latest in force: 2024-08-01) · <http://gdb.ow.ch/app/de/texts_of_law/141.114>
+GDB 141.114 · 4 versions, from 2012-01-01 (latest in force: 2027-01-01) · <http://gdb.ow.ch/app/de/texts_of_law/141.114>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -12,6 +12,7 @@ GDB 141.114 · 3 versions, from 2012-01-01 (latest in force: 2024-08-01) · <htt
 | Art. 6 | [art-006.md](art-006.md) | 1 | 2013-06-01 |
 | Art. 7 | [art-007.md](art-007.md) | 0 |  |
 | Art. 8 | [art-008.md](art-008.md) | 0 |  |
+| Art. 8a | [art-008a.md](art-008a.md) | 1 | 2027-01-01 |
 | Art. 9 | [art-009.md](art-009.md) | 0 |  |
 | Art. 10 | [art-010.md](art-010.md) | 1 | 2013-06-01 |
 | Art. 10a | [art-010a.md](art-010a.md) | 0 |  |
@@ -19,6 +20,6 @@ GDB 141.114 · 3 versions, from 2012-01-01 (latest in force: 2024-08-01) · <htt
 | Art. 11 | [art-011.md](art-011.md) | 1 | 2013-06-01 |
 | Art. 12 | [art-012.md](art-012.md) | 0 |  |
 | Art. 13 | [art-013.md](art-013.md) | 0 |  |
-| Gliederung | [gliederung.md](gliederung.md) | 0 |  |
+| Gliederung | [gliederung.md](gliederung.md) | 1 | 2027-01-01 |
 | Titel und Ingress | [ingress.md](ingress.md) | 0 |  |
-| Schlussformel | [schluss.md](schluss.md) | 2 | 2024-08-01 |
+| Schlussformel | [schluss.md](schluss.md) | 3 | 2027-01-01 |

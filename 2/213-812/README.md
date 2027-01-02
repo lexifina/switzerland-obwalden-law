@@ -1,6 +1,6 @@
-# Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2025/2026
+# Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2027/2028
 
-GDB 213.812 · 8 versions, from 2013-01-01 (latest in force: 2025-01-01) · <http://gdb.ow.ch/app/de/texts_of_law/213.812>
+GDB 213.812 · 8 versions, from 2013-01-01 (latest in force: 2027-01-01) · <http://gdb.ow.ch/app/de/texts_of_law/213.812>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
